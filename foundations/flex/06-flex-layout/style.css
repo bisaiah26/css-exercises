@@ -60,6 +60,7 @@ li {
 .footer {
   display:flex;
   justify-content: space-between;
+  background-color: #eeeeee;
 }
 .bottom {
   justify-content: flex-end;
