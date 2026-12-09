@@ -38,6 +38,8 @@ body {
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
   border-radius: 4px;
   flex: 0 0 300px;
+  padding: 10px;
+  margin: 15px;
 }
 .content {
   flex: 1;
@@ -46,6 +48,8 @@ body {
 .cards {
   display: flex;
   flex-wrap: wrap;
+  padding: 48px;
+ 
 }
 
 a {
